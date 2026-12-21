@@ -1,0 +1,6 @@
+{
+  "name": "No Blizzard IP",
+  "description": "Required in every TrinityForeverCore repository: fails if Blizzard client files or extracted client data are added.",
+  "iconName": "octicon shield-check",
+  "categories": ["Automation"]
+}

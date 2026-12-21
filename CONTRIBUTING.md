@@ -5,12 +5,15 @@ Thanks for helping. This guide applies to every repository in the organization u
 
 ## Ground rules
 
+- **No Blizzard IP, ever.** This is a hard rule with no exceptions. Never add client files, extracted client data
+  (DBC/DB2, maps, vmaps, mmaps), Blizzard art, audio, code or trademarks, or links to anything that bundles them.
+  Read [BLIZZARD_IP_POLICY.md](BLIZZARD_IP_POLICY.md). Pull requests that break it are closed and the content purged.
 - **Blizzlike only.** A change makes the game match Blizzard's realms, or fixes the server (crash, packet, pathing, script).
   No custom items, quests or rates. Something only some servers want can be a config switch that is off by default, or a module.
 - **Say where it comes from.** Sniff, client data, Wowhead, Questie, a video or a screenshot. Reviewers need to be able to check it.
 - **One change per pull request.** Keep it focused, explain what it fixes and how you tested it.
-- **Licensing.** Contributions are accepted under the repository's license (GPL-2.0 for `core`). Code or data from another
-  project must be named in the pull request and be compatible with that license. Never submit Blizzard client files.
+- **Licensing.** Contributions are accepted under the repository's license (GPL-2.0 for `ForeverCore`). Code or data from another
+  project must be named in the pull request and be compatible with that license.
 
 ## How to send a change
 
