@@ -1,0 +1,39 @@
+name: Bug report
+description: Something doesn't work or doesn't match Blizzard's realms.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What goes wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen
+      description: How it works on Blizzard's realms, and how you know (link, video, screenshot).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: ids
+    attributes:
+      label: Ids
+      description: Quest, NPC, item, spell or zone ids involved, if any.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Commit or release you are running, and the client build.
+    validations:
+      required: true

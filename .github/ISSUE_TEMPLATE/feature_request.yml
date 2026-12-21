@@ -1,0 +1,16 @@
+name: Feature or improvement
+description: Suggest a change. Remember the Blizzlike rule.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+      description: What should change, and what problem does it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: If it is Blizzlike behaviour, where can it be checked? If not, should it be an off-by-default switch?
