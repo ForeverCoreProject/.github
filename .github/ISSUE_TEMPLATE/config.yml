@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Questions and ideas
-    url: https://github.com/orgs/TrinityForeverCore/discussions
+    url: https://github.com/TrinityForeverCore/core/discussions
     about: Ask questions and talk ideas over before opening an issue.
   - name: Report a security vulnerability
     url: https://github.com/TrinityForeverCore/.github/blob/main/SECURITY.md
