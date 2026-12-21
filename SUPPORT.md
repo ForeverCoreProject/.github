@@ -1,7 +1,7 @@
 # Getting help
 
 - **Building or running the server:** read the repository's `README.md` and `doc/` folder first.
-- **Questions and ideas:** open a [discussion](https://github.com/TrinityForeverCore/core/discussions) or an issue with the question label.
+- **Questions and ideas:** open a [discussion](https://github.com/ForeverCoreProject/core/discussions) or an issue with the question label.
 - **Bugs:** open an issue using the bug form in the relevant repository.
 - **Security problems:** see [SECURITY.md](SECURITY.md). Never post them publicly.
 

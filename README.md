@@ -1,6 +1,6 @@
-# TrinityForeverCore/.github
+# ForeverCoreProject/.github
 
-Organization-wide files for [TrinityForeverCore](https://github.com/TrinityForeverCore).
+Organization-wide files for [ForeverCoreProject](https://github.com/ForeverCoreProject).
 
 - `profile/README.md`: the organization's public profile page.
 - `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`, `.github/ISSUE_TEMPLATE/` and
