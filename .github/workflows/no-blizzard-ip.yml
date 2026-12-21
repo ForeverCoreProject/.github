@@ -19,10 +19,10 @@ jobs:
           persist-credentials: false
 
       - name: Check out the policy check
-        if: github.repository != 'TrinityForeverCore/.github'
+        if: github.repository != 'ForeverCoreProject/.github'
         uses: actions/checkout@v4
         with:
-          repository: TrinityForeverCore/.github
+          repository: ForeverCoreProject/.github
           ref: main
           path: .no-blizzard-ip
           persist-credentials: false

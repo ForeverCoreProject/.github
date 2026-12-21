@@ -1,6 +1,6 @@
 # Hard rule: no Blizzard IP
 
-TrinityForeverCore never hosts, ships or links to Blizzard Entertainment's intellectual property. This is the same line
+ForeverCoreProject never hosts, ships or links to Blizzard Entertainment's intellectual property. This is the same line
 [TrinityCore](https://github.com/TrinityCore/TrinityCore) holds, and it has **no exceptions**: not for convenience, not for
 a test, not "just for a moment".
 
@@ -44,5 +44,5 @@ until a maintainer says yes.
 ## Reporting
 
 If you find Blizzard IP anywhere in this organization, report it privately to the
-[organization owners](https://github.com/orgs/TrinityForeverCore/people) or through a private security advisory
+[organization owners](https://github.com/orgs/ForeverCoreProject/people) or through a private security advisory
 (see [SECURITY.md](SECURITY.md)), so it can be removed before it spreads.

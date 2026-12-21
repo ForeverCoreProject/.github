@@ -5,7 +5,7 @@
 Please **do not** report security problems in public issues, pull requests or chat.
 
 Report them privately through GitHub: open the affected repository, go to **Security → Report a vulnerability**
-(for `ForeverCore`: <https://github.com/TrinityForeverCore/ForeverCore/security/advisories/new>). Only maintainers can see the report.
+(for `ForeverCore`: <https://github.com/ForeverCoreProject/ForeverCore/security/advisories/new>). Only maintainers can see the report.
 
 Please include:
 

@@ -60,7 +60,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement, the
-[organization owners](https://github.com/orgs/TrinityForeverCore/people), by
+[organization owners](https://github.com/orgs/ForeverCoreProject/people), by
 private message, or through GitHub's
 [report content](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam)
 feature. All complaints will be reviewed and investigated promptly and fairly.

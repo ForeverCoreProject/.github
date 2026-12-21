@@ -15,4 +15,4 @@
 - [ ] One focused change
 - [ ] Blizzlike, or behind a config switch that is off by default
 - [ ] Code or data from other projects is credited and license-compatible
-- [ ] **No Blizzard IP**: no client files, extracted client data, Blizzard art, audio, code or trademarks ([policy](https://github.com/TrinityForeverCore/.github/blob/main/BLIZZARD_IP_POLICY.md))
+- [ ] **No Blizzard IP**: no client files, extracted client data, Blizzard art, audio, code or trademarks ([policy](https://github.com/ForeverCoreProject/.github/blob/main/BLIZZARD_IP_POLICY.md))

@@ -95,7 +95,7 @@ def main(root: str) -> int:
             print(f"  {rel}: {why}")
             if os.environ.get("GITHUB_ACTIONS"):
                 print(f"::error file={rel}::Blizzard IP: {why}. See BLIZZARD_IP_POLICY.md")
-        print("\nThis is a hard rule: https://github.com/TrinityForeverCore/.github/blob/main/BLIZZARD_IP_POLICY.md")
+        print("\nThis is a hard rule: https://github.com/ForeverCoreProject/.github/blob/main/BLIZZARD_IP_POLICY.md")
         print("Remove the files (and purge them from history if they were ever pushed).")
         return 1
     note = f", {len(allow)} allowlisted in {ALLOW_FILE}" if allow else ""

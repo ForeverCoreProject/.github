@@ -1,4 +1,4 @@
-# Contributing to TrinityForeverCore
+# Contributing to ForeverCoreProject
 
 Thanks for helping. This guide applies to every repository in the organization unless a repository has its own
 `CONTRIBUTING.md`, which then takes precedence.

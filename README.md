@@ -1,6 +1,6 @@
-# TrinityForeverCore/.github
+# ForeverCoreProject/.github
 
-Organization-wide files for [TrinityForeverCore](https://github.com/TrinityForeverCore).
+Organization-wide files for [ForeverCoreProject](https://github.com/ForeverCoreProject).
 
 - `profile/README.md`: the organization's public profile page.
 - `BLIZZARD_IP_POLICY.md`: the hard rule that no Blizzard IP is ever hosted, shipped or linked.
