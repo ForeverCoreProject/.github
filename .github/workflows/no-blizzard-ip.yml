@@ -1,0 +1,33 @@
+# Shared check for the hard rule in BLIZZARD_IP_POLICY.md: no Blizzard client files or extracted client data.
+# Every repository in the organization calls this workflow; see workflow-templates/no-blizzard-ip.yml.
+name: No Blizzard IP (shared)
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    name: scan
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check out the policy check
+        if: github.repository != 'ForeverCoreProject/.github'
+        uses: actions/checkout@v4
+        with:
+          repository: ForeverCoreProject/.github
+          ref: main
+          path: .no-blizzard-ip
+          persist-credentials: false
+
+      - name: Scan for Blizzard client files
+        run: |
+          if [ -d .no-blizzard-ip ]; then script=.no-blizzard-ip/scripts/check_no_blizzard_ip.py; else script=scripts/check_no_blizzard_ip.py; fi
+          python3 -I "$script" .
